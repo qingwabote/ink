@@ -52,7 +52,7 @@ Unity 并不会在构建时自动排除 [BakingType], Baker 与 Baking System, �
 Web Stripping Tool 并不会将 data 文件里的类型的元数据一并剔除
 
 ### Addressables & Entities
-Addressables 与 Entities 互不兼容。Entities 不会从 Addressables bundle 拉取资源，而是自己储存，所以Entities 里不要显示引用 Addressables bundle 的资源依赖“自动”管理
+Addressables 与 Entities 互不兼容。Entities 不会从 Addressables bundle 拉取资源，而是自己储存，所以 Entities 里不要显示引用 Addressables bundle 的资源指望“自动”管理
 
 ### Use larger block sizes for ASTC compressed textures
 [When ASTC is selected in build settings (or Player Settings for Unity versions that have it) the ASTC block size depends on the “Compression” dropdown in the Default platform tab of the TextureImporter UI (Normal=6x6, Low=8x8, High=4x4)](https://discussions.unity.com/t/what-astc-compression-used-in-build-settings-corresponds-to-the-one-used-in-texture-import-settings/869993/2)
